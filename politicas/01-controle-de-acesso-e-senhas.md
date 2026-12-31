@@ -2,7 +2,7 @@
 
 | Versão | Status | Data | Classificação |
 |---|---|---|---|
-| 1.0 | Minuta | 31/12/2026 | Uso interno |
+| 1.0 | Minuta | 31/12/2026 | Público (modelo fictício) |
 
 ## 1. Objetivo
 
@@ -22,7 +22,7 @@ Aplica-se a:
 - NIST SP 800-63B-4
 - LGPD (Lei nº 13.709/2018, art. 46)
 
-## 4. 📝 Diretrizes
+## 4. Diretrizes
 
 ### 4.1 Senhas
 
@@ -40,7 +40,7 @@ A implantação segue as fases abaixo, com prazos contados a partir da aprovaç�
 
 | Fase | Público | Prazo máximo |
 |---|---|---|
-| 1 | Contas privilegiadas (admin, root, nuvem) e e-mail corporativo | 15 dias |
+| 1 | Contas privilegiadas (admin, root, nuvem e administração de e-mail) | 15 dias |
 | 2 | Acesso remoto e terceiros |60 dias |
 | 3 | Demais usuários | 90 dias |
 
