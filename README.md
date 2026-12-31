@@ -6,7 +6,7 @@ Repositório com documentos de Governança, Risco e Conformidade que desenvolvo 
 
 | Documento | Tema | Referências | Status |
 |---|---|---|---|
-| [Política de Senhas e MFA](politicas/politica-senhas-mfa.md) | Controle de acesso | ISO/IEC 27001, NIST SP 800-63B-4, LGPD | Minuta |
+| [Política de Senhas e MFA](politicas/01-controle-de-acesso-e-senhas.md) | Controle de acesso | ISO/IEC 27001, NIST SP 800-63B-4, LGPD | Minuta |
 
 ## Sobre mim
 
