@@ -1,4 +1,4 @@
-# Portfólio de GRC
+# 🛡️ Políticas de Segurança | GRC
 
 Repositório com documentos de Governança, Risco e Conformidade que desenvolvo para estudo e prática.
 
